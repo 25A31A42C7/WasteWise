@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ww-white: #ffffff;
+  --color-ww-soft: #f1f8f1;
+  --color-ww-tint: #e8f5e9;
+  --color-ww-primary: #15803d;
+  --color-ww-primary-dark: #14532d;
+  --color-ww-primary-hover: #166534;
+  --color-ww-secondary: #22c55e;
+  --color-ww-ink: #1f2937;
+  --color-ww-muted: #4b5563;
+  --color-ww-border: #d1e3d4;
+}
+
+:root {
+  color-scheme: light;
+  --ww-bg-primary: #f1f8f1;
+  --ww-bg-secondary: #e8f5e9;
+  --ww-primary: #15803d;
+  --ww-primary-dark: #14532d;
+  --ww-primary-hover: #166534;
+  --ww-secondary: #22c55e;
+  --ww-card: rgba(255, 255, 255, 0.84);
+  --ww-text-main: #14532d;
+  --ww-text-muted: #4b5563;
+  --ww-border: rgba(21, 128, 61, 0.14);
+}
+
+html,
+body,
+#root {
+  background-color: var(--ww-bg-primary);
+  color: #1f2937;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Transparent white glass-effect surfaces over lush forest photography */
+.ww-glass {
+  background-color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    0 10px 30px -10px rgba(20, 83, 45, 0.14),
+    0 2px 8px -2px rgba(20, 83, 45, 0.06);
+}
+
+.ww-glass-strong {
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow:
+    0 8px 24px -8px rgba(20, 83, 45, 0.12),
+    0 1px 4px -1px rgba(20, 83, 45, 0.05);
+}
+
+.ww-glass-soft {
+  background-color: rgba(241, 248, 241, 0.76);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 6px 20px -8px rgba(20, 83, 45, 0.12);
+}
+
+/* Subtle light-green & white translucent overlays for forest photography */
+.ww-forest-overlay-hero {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(241, 248, 241, 0.56) 45%,
+    rgba(255, 255, 255, 0.82) 100%
+  );
+}
+
+.ww-forest-overlay-canopy {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.78) 0%,
+    rgba(241, 248, 241, 0.68) 50%,
+    rgba(255, 255, 255, 0.84) 100%
+  );
+}
+
+.ww-forest-overlay-aerial {
+  background: linear-gradient(
+    180deg,
+    rgba(241, 248, 241, 0.72) 0%,
+    rgba(255, 255, 255, 0.64) 55%,
+    rgba(241, 248, 241, 0.84) 100%
+  );
+}
+
+.ww-forest-overlay-dashboard {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.68) 0%,
+    rgba(241, 248, 241, 0.62) 50%,
+    rgba(232, 245, 233, 0.72) 100%
+  );
+}
+
+/* Smooth fade transition using compositor properties only */
+@keyframes ww-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ww-fade-in {
+  animation: ww-fade-in 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ww-fade-in {
+    animation: none;
+  }
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid #15803d;
+  outline-offset: 2px;
+}
+
+/* Light-themed form elements */
+input,
+select,
+textarea {
+  background-color: rgba(255, 255, 255, 0.94);
+  color: #1f2937;
+}

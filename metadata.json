@@ -1,0 +1,8 @@
+{
+  "name": "Remix WasteWise",
+  "description": "Smart waste collection and recycling platform connecting households, collectors, and recycling centers with live tracking and environmental impact analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
